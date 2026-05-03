@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Bratec Science Earth
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+
+</head>
+
+<body>
+
+<div id="loadingScreen">
+
+    <div id="loadingBackground"></div>
+
+    <div id="loadingOverlay"></div>
+
+    <div id="loadingContent">
+
+        <h1 id="loadingTitle">
+            Bratec Science Earth
+        </h1>
+
+        <div id="googleLoader"></div>
+
+    </div>
+
+</div>
+
+<div id="topBar">
+
+    <div id="logoArea">
+
+        <img
+            src="assets/logo.png"
+            id="earthLogo"
+        >
+
+    </div>
+
+    <div id="searchContainer">
+
+        <input
+            type="text"
+            placeholder="Pesquisar no Bratec Science Earth"
+            id="searchInput"
+        >
+
+    </div>
+
+    <div id="topIcons">
+
+        <button class="topBtn">↶</button>
+        <button class="topBtn">↷</button>
+        <button class="topBtn">⟳</button>
+        <button class="topBtn">📍</button>
+        <button class="topBtn">🗺</button>
+        <button class="topBtn">🧭</button>
+        <button class="topBtn">📏</button>
+        <button class="topBtn">🖼</button>
+
+    </div>
+
+</div>
+
+<div id="map"></div>
+
+<div id="leftMiniMap"></div>
+
+<div id="bottomRightControls">
+
+    <button class="circleBtn">🧍</button>
+
+    <button class="circleBtn">🧭</button>
+
+    <button class="circleBtn">3D</button>
+
+    <button class="circleBtn">▲</button>
+
+    <button class="circleBtn">−</button>
+
+    <button class="circleBtn">+</button>
+
+</div>
+
+<div id="bottomBar">
+
+    <div>
+        Bratec
+    </div>
+
+    <div>
+        100%
+    </div>
+
+    <div>
+        Atribuição de dados
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
